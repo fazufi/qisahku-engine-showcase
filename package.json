@@ -1,0 +1,15 @@
+{
+  "name": "chrome-lane",
+  "version": "2.0.0",
+  "description": "Multi-session Chrome automation over CDP: one tab (lane) per session, addressed by target id, with cross-process host locks and account guard. macOS, Windows, Linux.",
+  "bin": {
+    "chrome-lane": "chrome-lane.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.3"
+  },
+  "license": "MIT"
+}
